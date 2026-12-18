@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Laboratório de Estudo - JS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="painel">
+    <h2>Personalizador de Cartão</h2>
+
+    <!-- O cartão que será alterado -->
+    <div id="cartao" class="cartao">
+      <h3 id="tituloCartao">Seu Nome Aqui</h3>
+      <p id="subtituloCartao">Aprendendo JavaScript na prática!</p>
+    </div>
+
+    <!-- Controles (Eventos change e click) -->
+    <div class="controles">
+      <label for="inputNome">Digite um nome (evento change):</label>
+      <input type="text" id="inputNome" placeholder="Ex: Maria (clique fora depois)">
+
+      <label for="selectCor">Escolha a cor de fundo (evento change):</label>
+      <select id="selectCor">
+        <option value="#ffffff">Branco Padrão</option>
+        <option value="#ffeaa7">Amarelo Pastel</option>
+        <option value="#74b9ff">Azul Claro</option>
+        <option value="#a29bfe">Roxo Suave</option>
+      </select>
+
+      <div class="botoes">
+        <button id="btnAumentar">Aumentar Letra (click)</button>
+        <button id="btnTema">Modo Escuro (click + classList)</button>
+        <button id="btnReset">Resetar Tudo (click)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Inclusão de JS EXTERNO no final do body -->
+  <script src="script.js"></script>
+</body>
+</html>
